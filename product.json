@@ -1,0 +1,61 @@
+{
+  "products": [
+    {
+      "id": 9633567211868,
+      "title": "Abonnement Sisters for Life",
+      "handle": "sister-for-life",
+      "body_html": "<div class=\"p-rich_text_section\">Profite d\u00e8s maintenant de<span>\u00a0</span><b data-stringify-type=\"bold\">Sisters for Life</b><span>\u00a0</span>!</div>\n<div class=\"p-rich_text_section\">\n<br>Ajoute l'<b data-stringify-type=\"bold\">Abonnement Sisters For Life</b><span>\u00a0</span>\u00e0 ton panier pour seulement<span>\u00a0</span><b data-stringify-type=\"bold\">19\u20ac/an</b><span>\u00a0</span>et b\u00e9n\u00e9ficie imm\u00e9diatement de ses avantages exclusifs :<br>\n</div>\n<ul data-border=\"0\" data-indent=\"0\" class=\"p-rich_text_list p-rich_text_list__bullet p-rich_text_list--nested\" data-list-tree=\"true\" data-stringify-type=\"unordered-list\">\n<li data-stringify-border=\"0\" data-stringify-indent=\"0\">\n<b data-stringify-type=\"bold\">-10% de r\u00e9duction instantan\u00e9e</b><span>\u00a0</span>sur toutes tes commandes, sans exception !</li>\n<li data-stringify-border=\"0\" data-stringify-indent=\"0\">\n<b data-stringify-type=\"bold\">Livraison en point relais gratuite</b><span>, </span>sans minimum d'achat et toute l'ann\u00e9e !</li>\n<li data-stringify-border=\"0\" data-stringify-indent=\"0\">\n<strong>Acc\u00e8s en avant premi\u00e8re 48h00</strong> pour d\u00e9couvrir nos nouveaut\u00e9s et \u00e9ditions limit\u00e9es !</li>\n</ul>\n<div class=\"p-rich_text_section\">Avec<span>\u00a0</span><b data-stringify-type=\"bold\">Sisters for Life</b>, c\u2019est des \u00e9conomies assur\u00e9es et une exp\u00e9rience shopping sans frais suppl\u00e9mentaires, d\u00e8s aujourd\u2019hui.</div>\n<div class=\"p-rich_text_section\">\n<br>Pourquoi attendre ? Rejoins notre communaut\u00e9 et fais toi plaisir tout en profitant de ces avantages d\u00e8s ton premier achat !</div>\n<div class=\"p-rich_text_section\"><br></div>\n<div class=\"p-rich_text_section\">Abonnement non remboursable.</div>",
+      "published_at": "2024-12-03T09:56:00+01:00",
+      "created_at": "2024-10-10T09:12:26+02:00",
+      "updated_at": "2026-05-19T15:48:42+02:00",
+      "vendor": "Sisters Republic FR",
+      "product_type": "Accessoires",
+      "tags": [
+        "subscription"
+      ],
+      "variants": [
+        {
+          "id": 49515245142364,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "ABON-SISTERSFORLIFE",
+          "requires_shipping": false,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "19.00",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 9633567211868,
+          "created_at": "2024-10-10T09:12:27+02:00",
+          "updated_at": "2026-05-19T15:48:42+02:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 76112955212157,
+          "created_at": "2025-06-02T09:46:50+02:00",
+          "position": 1,
+          "updated_at": "2025-06-03T01:31:39+02:00",
+          "product_id": 9633567211868,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0032/0061/4464/files/sisters_for_life-mob_6b128986-8844-4b50-9b15-527e8dbf2ac4.jpg?v=1748907099",
+          "width": 700,
+          "height": 806
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    }
+  ]
+}

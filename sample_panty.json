@@ -1,0 +1,207 @@
+{
+  "id": 15302426493309,
+  "title": "Culotte Ado Sans Couture Joy Cosmic",
+  "handle": "culotte-ado-sans-couture-cosmic",
+  "body_html": "<p>Celle qui te propulse dans une galaxie de confort !\u00a0C\u2019est la p\u00e9pite futuriste de ton tiroir, enfin une culotte qui repousse les limites de la discr\u00e9tion. Gr\u00e2ce \u00e0 ses finitions thermocoll\u00e9es, elle offre un v\u00e9ritable effet sans couture qui reste ind\u00e9celable, m\u00eame sous tes tenues les plus ajust\u00e9es.<br><br>Pourquoi on l'adore ? Sa maille souple et innovante t'enveloppe comme une seconde peau pour une libert\u00e9 de mouvement totale. Avec Cosmic, pr\u00e9pare-toi \u00e0 d\u00e9coller : elle galbe ta silhouette tout en se faisant oublier, pour que tu puisses avoir la t\u00eate dans les \u00e9toiles sans te soucier de tes r\u00e8gles.\u00a0<br><br>Dispo en flux SUPER : pour les r\u00e8gles normales \u00e0 abondantes #bebravegirl !<br></p>",
+  "published_at": "2025-12-18T19:20:15+01:00",
+  "created_at": "2025-06-16T11:59:29+02:00",
+  "updated_at": "2026-05-19T15:49:08+02:00",
+  "vendor": "Sisters Republic FR",
+  "product_type": "",
+  "tags": [
+    "tag-collection: NOUVEAUT\u00c9-#ffffff-#000000",
+    "tag-collection: SANS COUTURE-#ffffff-#000000"
+  ],
+  "variants": [
+    {
+      "id": 56231924040061,
+      "title": "10-11 ans / Super / Cosmic",
+      "option1": "10-11 ans",
+      "option2": "Super",
+      "option3": "Cosmic",
+      "sku": "JOY-CO-10-SU",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "price": "29.80",
+      "grams": 0,
+      "compare_at_price": "32.80",
+      "position": 1,
+      "product_id": 15302426493309,
+      "created_at": "2025-06-16T11:59:29+02:00",
+      "updated_at": "2026-05-19T15:49:08+02:00"
+    },
+    {
+      "id": 56231924072829,
+      "title": "XXS / 12 ans / Super / Cosmic",
+      "option1": "XXS / 12 ans",
+      "option2": "Super",
+      "option3": "Cosmic",
+      "sku": "JOY-CO-XXS-SU",
+      "requires_shipping": true,
+      "taxable": false,
+      "featured_image": null,
+      "available": true,
+      "price": "29.80",
+      "grams": 0,
+      "compare_at_price": "32.80",
+      "position": 2,
+      "product_id": 15302426493309,
+      "created_at": "2025-06-16T11:59:29+02:00",
+      "updated_at": "2026-05-19T15:49:08+02:00"
+    },
+    {
+      "id": 56231924105597,
+      "title": "XS / 14 ans / Super / Cosmic",
+      "option1": "XS / 14 ans",
+      "option2": "Super",
+      "option3": "Cosmic",
+      "sku": "JOY-CO-XS-SU",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "price": "29.80",
+      "grams": 0,
+      "compare_at_price": "32.80",
+      "position": 3,
+      "product_id": 15302426493309,
+      "created_at": "2025-06-16T11:59:29+02:00",
+      "updated_at": "2026-05-19T15:49:08+02:00"
+    },
+    {
+      "id": 56231924138365,
+      "title": "S / 16 ans / Super / Cosmic",
+      "option1": "S / 16 ans",
+      "option2": "Super",
+      "option3": "Cosmic",
+      "sku": "JOY-CO-S-SU",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "price": "29.80",
+      "grams": 0,
+      "compare_at_price": "32.80",
+      "position": 4,
+      "product_id": 15302426493309,
+      "created_at": "2025-06-16T11:59:29+02:00",
+      "updated_at": "2026-05-19T15:49:08+02:00"
+    },
+    {
+      "id": 56231924171133,
+      "title": "M / 18 ans / Super / Cosmic",
+      "option1": "M / 18 ans",
+      "option2": "Super",
+      "option3": "Cosmic",
+      "sku": "JOY-CO-M-SU",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "price": "29.80",
+      "grams": 0,
+      "compare_at_price": "32.80",
+      "position": 5,
+      "product_id": 15302426493309,
+      "created_at": "2025-06-16T11:59:29+02:00",
+      "updated_at": "2026-05-19T15:49:08+02:00"
+    }
+  ],
+  "images": [
+    {
+      "id": 80271339848061,
+      "created_at": "2026-02-20T14:47:37+01:00",
+      "position": 1,
+      "updated_at": "2026-02-21T10:42:11+01:00",
+      "product_id": 15302426493309,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0032/0061/4464/files/culotte-sans-couture-ado-cosmo_1_b9ed0534-a00c-4b60-9184-7038c9abdb08.webp?v=1771666931",
+      "width": 948,
+      "height": 1200
+    },
+    {
+      "id": 80225655816573,
+      "created_at": "2026-02-17T14:38:27+01:00",
+      "position": 2,
+      "updated_at": "2026-02-20T14:48:12+01:00",
+      "product_id": 15302426493309,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0032/0061/4464/files/SISTERSREPUBLIC_Ficheproduit_CulotteSansCoutureJOYCOSMIC_LifeStyle1_d2d720f4-fafe-44f7-b9f3-c66dede1c430.png?v=1771595292",
+      "width": 948,
+      "height": 1200
+    },
+    {
+      "id": 80271339880829,
+      "created_at": "2026-02-20T14:47:37+01:00",
+      "position": 3,
+      "updated_at": "2026-02-21T10:42:11+01:00",
+      "product_id": 15302426493309,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0032/0061/4464/files/culotte-sans-couture-ado-cosmo_3_1594333b-1d5e-4a84-ae7b-a21674e1151e.webp?v=1771666931",
+      "width": 948,
+      "height": 1200
+    },
+    {
+      "id": 80271339946365,
+      "created_at": "2026-02-20T14:47:37+01:00",
+      "position": 4,
+      "updated_at": "2026-02-21T10:42:12+01:00",
+      "product_id": 15302426493309,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0032/0061/4464/files/culotte-sans-couture-ado-cosmo_4_2a2cb103-3d35-481b-a612-5dabb1e2f897.webp?v=1771666932",
+      "width": 948,
+      "height": 1200
+    },
+    {
+      "id": 80271339815293,
+      "created_at": "2026-02-20T14:47:37+01:00",
+      "position": 5,
+      "updated_at": "2026-02-21T10:42:11+01:00",
+      "product_id": 15302426493309,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0032/0061/4464/files/culotte-sans-couture-ado-cosmo_2_666b084f-e7f5-40ab-9226-43678e59310e.webp?v=1771666931",
+      "width": 948,
+      "height": 1200
+    },
+    {
+      "id": 80271339913597,
+      "created_at": "2026-02-20T14:47:37+01:00",
+      "position": 6,
+      "updated_at": "2026-02-21T10:42:12+01:00",
+      "product_id": 15302426493309,
+      "variant_ids": [],
+      "src": "https://cdn.shopify.com/s/files/1/0032/0061/4464/files/culotte-sans-couture-ado-cosmo_5_347fde9d-a260-43eb-98a6-e433910ba8bb.webp?v=1771666932",
+      "width": 948,
+      "height": 1200
+    }
+  ],
+  "options": [
+    {
+      "name": "Taille",
+      "position": 1,
+      "values": [
+        "10-11 ans",
+        "XXS / 12 ans",
+        "XS / 14 ans",
+        "S / 16 ans",
+        "M / 18 ans"
+      ]
+    },
+    {
+      "name": "Absorption",
+      "position": 2,
+      "values": [
+        "Super"
+      ]
+    },
+    {
+      "name": "Couleur",
+      "position": 3,
+      "values": [
+        "Cosmic"
+      ]
+    }
+  ]
+}
